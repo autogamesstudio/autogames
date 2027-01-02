@@ -1,7 +1,7 @@
 <!DOCTYPE html>
 <html lang="tr">
 <head>
-<meta charset="UTF-8"><meta name="viewport" content="width=device-width, initial-scale=1.0">
+<meta charset="UTF-8"><meta name="viewport" content="width=device-width,initial-scale=1.0">
 <meta name="google-site-verification" content="Iv-r7vLNDyIk_LuqB8M2mqmggOf4lFWVs2eqM54aWR4" />
 <title>Autogames | Resmi Oyun Stüdyosu</title>
 <style>
@@ -9,63 +9,46 @@
 *{margin:0;padding:0;box-sizing:border-box;font-family:'Segoe UI',sans-serif}
 html{scroll-behavior:smooth}body{background:var(--bg);color:var(--text);line-height:1.6}
 header{display:flex;justify-content:space-between;align-items:center;padding:15px 8%;border-bottom:1px solid var(--border);position:sticky;top:0;background:#000;z-index:100}
-.logo-img{height:48px;width:auto}nav a{color:var(--muted);text-decoration:none;margin-left:16px;font-weight:500;font-size:.9rem}nav a:hover{color:#fff}
-.hero{text-align:center;padding:60px 8% 80px;border-bottom:1px solid var(--border)}
-.hero-logo{max-width:450px;width:100%;margin:0 auto 20px;display:block}.hero p{color:var(--muted);max-width:550px;margin:0 auto 30px;font-size:1.1rem}
-.btn{display:inline-block;padding:14px 32px;background:#fff;color:#000;text-decoration:none;font-weight:800;border-radius:6px;cursor:pointer;border:none}
-.section{padding:65px 8%;max-width:1000px;margin:0 auto}
-.title{font-size:1.8rem;margin-bottom:28px;border-left:4px solid #fff;padding-left:15px;text-transform:uppercase;letter-spacing:1px}
-.market-empty{background:var(--card);border:1px dashed #333;border-radius:12px;padding:45px 20px;text-align:center;color:var(--muted)}.market-empty h4{color:#fff;font-size:1.2rem;margin-bottom:8px}
+.logo-img{height:48px}nav a{color:var(--muted);text-decoration:none;margin-left:15px;font-size:.9rem}nav a:hover{color:#fff}
+.hero{text-align:center;padding:55px 8% 75px;border-bottom:1px solid var(--border)}
+.hero-logo{max-width:440px;width:100%;margin:0 auto 20px;display:block}.hero p{color:var(--muted);max-width:540px;margin:0 auto 28px;font-size:1.08rem}
+.btn{display:inline-block;padding:13px 30px;background:#fff;color:#000;text-decoration:none;font-weight:800;border-radius:6px;cursor:pointer;border:none}
+.section{padding:60px 8%;max-width:1000px;margin:0 auto}
+.title{font-size:1.7rem;margin-bottom:25px;border-left:4px solid #fff;padding-left:14px;text-transform:uppercase}
+.box{background:var(--card);border:1px solid var(--border);padding:30px;border-radius:12px}
+.empty{border-style:dashed;text-align:center;color:var(--muted)}.empty h4{color:#fff;margin-bottom:6px}
 .card{display:flex;flex-wrap:wrap;background:var(--card);border:1px solid var(--border);border-radius:12px;overflow:hidden}
-.visual{flex:1 1 350px;min-height:250px;background:#1a1a1a;display:flex;flex-direction:column;align-items:center;justify-content:center;border-right:1px solid var(--border)}.visual span{font-size:3rem;font-weight:900;letter-spacing:5px}
-.details{flex:1 1 350px;padding:35px}.details h3{font-size:2rem;margin-bottom:10px}.details p{color:var(--muted);margin-bottom:20px}
-.ctrl-grid{display:grid;grid-template-columns:repeat(auto-fit,minmax(210px,1fr));gap:14px;margin-bottom:20px}
-.ctrl-item{background:var(--card);border:1px solid var(--border);padding:14px 16px;border-radius:10px;display:flex;align-items:center;gap:12px}
-.key-cap{background:#222;border:1px solid #555;color:#fff;font-weight:800;font-size:.82rem;padding:5px 10px;border-radius:6px;white-space:nowrap}
-.ctrl-item span{color:#ccc;font-size:.9rem}
-.how-box{background:var(--card);border:1px solid var(--border);padding:24px 28px;border-radius:12px;color:#bbb;font-size:.95rem}
-.how-box strong{color:#fff}
-.ach-grid{display:grid;grid-template-columns:repeat(auto-fit,minmax(280px,1fr));gap:18px}
-.ach-card{display:flex;align-items:center;gap:16px;background:linear-gradient(145deg,#141414,#0a0a0a);border:1px solid #2a2a2a;padding:18px;border-radius:12px;cursor:pointer;transition:.3s}
-.ach-card.unlocked{border-color:#fff;background:#1c1c1c}
-.ach-badge{width:60px;height:60px;border-radius:12px;display:flex;align-items:center;justify-content:center;flex-shrink:0;border:1px solid #333}
-.badge-bear{background:radial-gradient(circle,#4a1515,#140505);border-color:#7f1d1d}.badge-craft{background:radial-gradient(circle,#422c10,#140d03);border-color:#92400e}.badge-tree{background:radial-gradient(circle,#123822,#04120a);border-color:#166534}
-.ach-info h4{font-size:1.1rem;margin-bottom:4px;color:#fff}.ach-info p{color:var(--muted);font-size:.86rem}.ach-status{font-size:.72rem;color:#777;margin-top:5px;display:block;text-transform:uppercase}.ach-card.unlocked .ach-status{color:#fff;font-weight:800}
-.notif-box{background:var(--card);border:1px solid var(--border);padding:32px;border-radius:12px;display:flex;flex-wrap:wrap;align-items:center;justify-content:space-between;gap:20px}
-.notif-text h4{font-size:1.2rem;margin-bottom:5px;color:#fff}.notif-text p{color:var(--muted);font-size:.95rem}.notif-status{font-size:.8rem;color:#888;margin-top:6px;display:block}
-.about-box{background:var(--card);border:1px solid var(--border);padding:32px;border-radius:12px;color:#ccc;font-size:1.05rem}.about-box p+p{margin-top:14px}
-footer{text-align:center;padding:30px;border-top:1px solid var(--border);color:var(--muted);font-size:.9rem}
+.visual{flex:1 1 340px;min-height:240px;background:#1a1a1a;display:flex;flex-direction:column;align-items:center;justify-content:center;border-right:1px solid var(--border)}.visual span{font-size:3rem;font-weight:900;letter-spacing:5px}
+.details{flex:1 1 340px;padding:32px}.details h3{font-size:1.9rem;margin-bottom:10px}.details p{color:var(--muted);margin-bottom:20px}
+.cgrid{display:grid;grid-template-columns:repeat(auto-fit,minmax(200px,1fr));gap:12px;margin-bottom:18px}
+.citem{background:var(--card);border:1px solid var(--border);padding:12px 14px;border-radius:8px;display:flex;align-items:center;gap:10px;font-size:.88rem;color:#ccc}
+.kcap{background:#222;border:1px solid #555;color:#fff;font-weight:800;font-size:.78rem;padding:4px 8px;border-radius:5px;white-space:nowrap}
+.agrid{display:grid;grid-template-columns:repeat(auto-fit,minmax(275px,1fr));gap:16px}
+.acard{display:flex;align-items:center;gap:14px;background:#121212;border:1px solid #2a2a2a;padding:16px;border-radius:12px;cursor:pointer}
+.acard.unlocked{border-color:#fff;background:#1c1c1c}
+.abadge{width:56px;height:56px;border-radius:10px;display:flex;align-items:center;justify-content:center;flex-shrink:0;border:1px solid #333}
+.bb{background:#3b1111;border-color:#7f1d1d}.bc{background:#38240c;border-color:#92400e}.bt{background:#0f2e1c;border-color:#166534}
+.ainfo h4{font-size:1.05rem;color:#fff}.ainfo p{color:var(--muted);font-size:.84rem}.astat{font-size:.7rem;color:#777;margin-top:4px;display:block;text-transform:uppercase}.acard.unlocked .astat{color:#fff;font-weight:800}
+.nbox{display:flex;flex-wrap:wrap;align-items:center;justify-content:space-between;gap:18px}
+footer{text-align:center;padding:28px;border-top:1px solid var(--border);color:var(--muted);font-size:.88rem}
 @media(max-width:768px){.visual{border-right:none;border-bottom:1px solid var(--border)}nav{display:none}}
 </style>
 <script>
-function resimDene(img){const d=["logo.PNG","logo.jpg","logo.JPG","logo.jpeg","logo.webp"];let i=parseInt(img.dataset.i||"0");if(i<d.length){img.dataset.i=i+1;img.src=d[i]}else{img.onerror=null}}
-function basarimAc(k){k.classList.toggle("unlocked");k.querySelector(".ach-status").textContent=k.classList.contains("unlocked")?"✔ Tamamlandı!":"🔒 Kilitli (Tamamladıysan tıkla)"}
+function resimDene(i){const d=["logo.PNG","logo.jpg","logo.JPG","logo.jpeg","logo.webp"];let n=parseInt(i.dataset.i||"0");if(n<d.length){i.dataset.i=n+1;i.src=d[n]}else{i.onerror=null}}
+function basarimAc(k){k.classList.toggle("unlocked");k.querySelector(".astat").textContent=k.classList.contains("unlocked")?"✔ Tamamlandı!":"🔒 Kilitli (Tamamladıysan tıkla)"}
 function demoAc(){window.open("https://"+["drive","google","com"].join(".")+"/file/d/1w2DziAnWvYL5ABRxunZD9fP2Xf5dTX-5/view?usp=sharing","_blank")}
-function bildirimAc(b){if("Notification"in window){Notification.requestPermission().then(function(p){if(p==="granted")new Notification("Autogames",{body:"Bildirimler etkinleştirildi!"})})}b.textContent="✔ Bildirimler Etkinleştirildi";b.style.background="#22c55e";b.style.color="#fff";document.getElementById("bDurum").textContent="Durum: Aktif — Duyurular açık."}
+function bildirimAc(b){if("Notification"in window)Notification.requestPermission().then(p=>{if(p==="granted")new Notification("Autogames",{body:"Bildirimler etkinleştirildi!"})});b.textContent="✔ Bildirimler Etkinleştirildi";b.style.background="#22c55e";b.style.color="#fff";document.getElementById("bd").textContent="Durum: Aktif — Duyurular açık."}
 </script>
 </head>
 <body>
-<header><a href="#"><img src="logo.png" alt="AUTOGAMES" class="logo-img" onerror="resimDene(this)"></a><nav><a href="#pazar">Item Pazar & Takas</a><a href="#oyun">Oyunlar</a><a href="#kontroller">Kontroller</a><a href="#basarimlar">Başarımlar</a><a href="#bildirimler">Bildirimler</a><a href="#hakkimizda">Hakkımızda</a></nav></header>
+<header><a href="#"><img src="logo.png" alt="AUTOGAMES" class="logo-img" onerror="resimDene(this)"></a><nav><a href="#pazar">Item Pazar</a><a href="#oyun">Oyunlar</a><a href="#kontroller">Kontroller</a><a href="#basarimlar">Başarımlar</a><a href="#bildirimler">Bildirimler</a><a href="#hakkimizda">Hakkımızda</a></nav></header>
 <div class="hero"><img src="logo.png" alt="AUTOGAMES" class="hero-logo" onerror="resimDene(this)"><p>Bağımsız oyun geliştirme stüdyosu. İlk projemiz TROY ile yeni dünyaları keşfetmeye hazır olun.</p><a href="#oyun" class="btn">TROY'u İncele</a></div>
-<div id="pazar" class="section"><h2 class="title">Item Pazarlama & Takas</h2><div class="market-empty"><h4>Oyun Eşyası Pazarı ve Takas Alanı</h4><p>Eşyalar çok yakında burada listelenecektir.</p></div></div>
+<div id="pazar" class="section"><h2 class="title">Item Pazarlama & Takas</h2><div class="box empty"><h4>Oyun Eşyası Pazarı ve Takas Alanı</h4><p>Eşyalar çok yakında burada listelenecektir.</p></div></div>
 <div id="oyun" class="section"><h2 class="title">Oyunlar</h2><div class="card"><div class="visual"><span>TROY</span><small>AUTOGAMES</small></div><div class="details"><h3>TROY (Demo)</h3><p>Gelişmiş atmosfer, gerçekçi dalga fizikleri ve çoklu dil desteğiyle tasarlanan oyun deneyimi.</p><button onclick="demoAc()" class="btn">TROY Demo İndir (.ZIP)</button></div></div></div>
-<div id="kontroller" class="section"><h2 class="title">Kontroller & Nasıl Oynanır</h2>
-<div class="ctrl-grid">
-<div class="ctrl-item"><div class="key-cap">W A S D</div><span>Hareket Etme</span></div>
-<div class="ctrl-item"><div class="key-cap">SHIFT / SPACE</div><span>Koşma ve Zıplama</span></div>
-<div class="ctrl-item"><div class="key-cap">SOL TIK</div><span>Ağaç Kes / Maden Kaz / Vur</span></div>
-<div class="ctrl-item"><div class="key-cap">SAĞ TIK / R</div><span>Eşya Yerleştir ve Döndür</span></div>
-<div class="ctrl-item"><div class="key-cap">E</div><span>Köylü Ticareti & Etkileşim</span></div>
-<div class="ctrl-item"><div class="key-cap">C</div><span>Üretim Masası (Craft)</span></div>
-<div class="ctrl-item"><div class="key-cap">I / TAB</div><span>Envanter Açma</span></div>
-<div class="ctrl-item"><div class="key-cap">F</div><span>Yemek Yeme</span></div>
-<div class="ctrl-item"><div class="key-cap">1 - 6</div><span>Alet Seçimi (El, Balta, Kazma...)</span></div>
-<div class="ctrl-item"><div class="key-cap">V</div><span>1. ve 3. Şahıs Kamera</span></div>
-</div>
-<div class="how-box"><p><strong>Nasıl Oynanır?</strong> İndirdiğiniz <strong>TROY.zip</strong> dosyasını klasöre çıkarıp oyunu başlatın. Gündüzleri ağaç keserek, maden kazarak ve köylülerle ticaret yaparak ekipman üretin. Geceleri ortaya çıkan zombi, iskelet ve ejderhalara karşı kendinizi koruyun; meşale veya ocak yakarak vücut ısınızı dengede tutun.</p></div>
-</div>
-<div id="basarimlar" class="section"><h2 class="title">Başarımlar</h2><div class="ach-grid">
-<div class="ach-card" onclick="basarimAc(this)"><div class="ach-badge badge-bear"><svg width="34" height="34" viewBox="0 0 64 64" fill="none"><path d="M14 10C18 24,16 40,12 54M26 8C30 24,28 42,24 56M38 10C42 25,40 41,36 54M50 14C53 26,51 39,48 50" stroke="#ef4444" stroke-width="5" stroke-linecap="round"/></svg></div><div class="ach-info"><h4>Ayıya Ölmek</h4><p>Vahşi doğanın acımasız yüzüyle tanış ve bir ayıya yenik düş.</p><span class="ach-status">🔒 Kilitli (Tamamladıysan tıkla)</span></div></div>
-<div class="ach-card" onclick="basarimAc(this)"><div class="ach-badge badge-craft"><svg width="34" height="34" viewBox="0 0 64 64" fill="none"><path d="M12 40H52L46 52H18L12 40Z" fill="#f59e0b"/><path d="M36 10L46 20L38 28L28 18Z" fill="#e5e7eb"/><path d="M33 23L18 38" stroke="#fbbf24" stroke-width="5" stroke-linecap="round"/></svg></div><div class="ach-info"><h4>İlk Craft Yapımı</h4><p>Topladığın malzemeleri birleştirerek ilk eşyanı üret.</p><span class="ach-status">🔒 Kilitli (Tamamladıysan tıkla)</span></div></div>
-<div class="ach-card" onclick="basarimAc(this)"><div class="ach-badge badge-tree"><svg width="34" height="34" viewBox="0 0 64 64" fill="none"><path d="M18 52L48 16" stroke="#d97706" stroke-width="6" stroke-linecap="round"/><path d="M36 14C44 10,54 14,56 22C48 24,42 26,38 30L32 22Z" fill="#e5e7eb"/><path d="M14 38C20 32,30 32,36 38L25 48Z" fill="#22c55e"/></svg></div><div class="ach-info"><h4>Ağaç Kesmek</h4><p>Hayatta kalmak için doğadan ilk odun kaynağını topla.</p><span class="ach-status">🔒 Kilitli (Tamamladıysan tıkla)</span></div></div>
-</div></div>
+<div id="kontroller" class="section"><h2 class="title">Kontroller & Nasıl Oynanır</h2><div class="cgrid"><div class="citem"><div class="kcap">W A S D</div><span>Hareket Etme</span></div><div class="citem"><div class="kcap">SHIFT / SPACE</div><span>Koşma & Zıplama</span></div><div class="citem"><div class="kcap">SOL TIK</div><span>Kes / Kaz / Vur</span></div><div class="citem"><div class="kcap">SAĞ TIK / R</div><span>Yerleştir & Döndür</span></div><div class="citem"><div class="kcap">E</div><span>Köylü Ticareti & Etkileşim</span></div><div class="citem"><div class="kcap">C</div><span>Üretim Masası</span></div><div class="citem"><div class="kcap">I / TAB</div><span>Envanter</span></div><div class="citem"><div class="kcap">F</div><span>Yemek Yeme</span></div><div class="citem"><div class="kcap">1 - 6</div><span>Alet Seçimi</span></div><div class="citem"><div class="kcap">V</div><span>Kamera Açısı</span></div></div><div class="box" style="color:#bbb;font-size:.95rem"><strong style="color:#fff">Nasıl Oynanır?</strong> İndirdiğiniz <strong>TROY.zip</strong> dosyasını klasöre çıkarıp oyunu başlatın. Gündüzleri ağaç kesip maden kazarak ve köylülerle ticaret yaparak ekipman üretin; geceleri zombi, iskelet ve ejderhalara karşı kendinizi koruyun.</div></div>
+<div id="basarimlar" class="section"><h2 class="title">Başarımlar</h2><div class="agrid"><div class="acard" onclick="basarimAc(this)"><div class="abadge bb"><svg width="32" height="32" viewBox="0 0 64 64" fill="none"><path d="M14 10C18 24,16 40,12 54M26 8C30 24,28 42,24 56M38 10C42 25,40 41,36 54M50 14C53 26,51 39,48 50" stroke="#ef4444" stroke-width="5" stroke-linecap="round"/></svg></div><div class="ainfo"><h4>Ayıya Ölmek</h4><p>Vahşi doğada bir ayıya yenik düş.</p><span class="astat">🔒 Kilitli (Tamamladıysan tıkla)</span></div></div><div class="acard" onclick="basarimAc(this)"><div class="abadge bc"><svg width="32" height="32" viewBox="0 0 64 64" fill="none"><path d="M12 40H52L46 52H18L12 40Z" fill="#f59e0b"/><path d="M36 10L46 20L38 28L28 18Z" fill="#e5e7eb"/><path d="M33 23L18 38" stroke="#fbbf24" stroke-width="5" stroke-linecap="round"/></svg></div><div class="ainfo"><h4>İlk Craft Yapımı</h4><p>Malzemeleri birleştirip ilk eşyanı üret.</p><span class="astat">🔒 Kilitli (Tamamladıysan tıkla)</span></div></div><div class="acard" onclick="basarimAc(this)"><div class="abadge bt"><svg width="32" height="32" viewBox="0 0 64 64" fill="none"><path d="M18 52L48 16" stroke="#d97706" stroke-width="6" stroke-linecap="round"/><path d="M36 14C44 10,54 14,56 22C48 24,42 26,38 30L32 22Z" fill="#e5e7eb"/><path d="M14 38C20 32,30 32,36 38L25 48Z" fill="#22c55e"/></svg></div><div class="ainfo"><h4>Ağaç Kesmek</h4><p>Doğadan ilk odun kaynağını topla.</p><span class="astat">🔒 Kilitli (Tamamladıysan tıkla)</span></div></div></div></div>
+<div id="bildirimler" class="section"><h2 class="title">Bildirimler</h2><div class="box nbox"><div><h4 style="color:#fff;margin-bottom:4px">🔔 Autogames Duyuru Bildirimleri</h4><p style="color:#aaa;font-size:.92rem">TROY güncellemeleri ve yeni duyurulardan anında haberdar ol.</p><span id="bd" style="font-size:.8rem;color:#888;display:block;margin-top:5px">Durum: Kapalı</span></div><button onclick="bildirimAc(this)" class="btn">Bildirimleri Etkinleştir</button></div></div>
+<div id="hakkimizda" class="section"><h2 class="title">Stüdyo Hakkında</h2><div class="box" style="color:#ccc"><p><strong>Autogames</strong>, tutku ve yaratıcılığı modern oyun teknolojileriyle birleştiren bağımsız bir oyun geliştirme stüdyosudur. Amacımız, oyunculara atmosferiyle içine çeken ve akıcı mekanikleriyle keyif veren özgün dünyalar sunmaktır.</p><p style="margin-top:12px">İlk projemiz <strong>TROY</strong> ile çıktığımız bu yolda; gelişmiş grafik detayları, gerçekçi fizik dinamikleri ve <strong>çoklu dil desteğiyle</strong> projelerimizi büyütmeye devam ediyoruz.</p></div></div>
+<footer>&copy; 2027 Autogames. Tüm hakları saklıdır.</footer>
+</body>
+</html>
