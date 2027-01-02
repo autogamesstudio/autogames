@@ -1,0 +1,68 @@
+<!DOCTYPE html>
+<html lang="tr">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta name="google-site-verification" content="Iv-r7vLNDyIk_LuqB8M2mqmggOf4lFWVs2eqM54aWR4" />
+    <title>Autogames | Resmi Oyun Stüdyosu</title>
+    <style>
+        :root { --bg: #000; --card: #111; --text: #fff; --muted: #aaa; --border: #262626; }
+        * { margin: 0; padding: 0; box-sizing: border-box; font-family: 'Segoe UI', sans-serif; }
+        body { background: var(--bg); color: var(--text); line-height: 1.6; }
+        header { display: flex; justify-content: space-between; align-items: center; padding: 15px 8%; border-bottom: 1px solid var(--border); position: sticky; top: 0; background: #000; z-index: 100; }
+        .logo-img { height: 48px; width: auto; }
+        nav a { color: var(--muted); text-decoration: none; margin-left: 20px; }
+        nav a:hover { color: #fff; }
+        .hero { text-align: center; padding: 60px 8% 80px; border-bottom: 1px solid var(--border); }
+        .hero-logo { max-width: 450px; width: 100%; margin: 0 auto 20px; display: block; }
+        .hero p { color: var(--muted); max-width: 550px; margin: 0 auto 30px; font-size: 1.1rem; }
+        .btn { display: inline-block; padding: 14px 32px; background: #fff; color: #000; text-decoration: none; font-weight: 800; border-radius: 6px; }
+        .section { padding: 70px 8%; max-width: 1000px; margin: 0 auto; }
+        .title { font-size: 1.8rem; margin-bottom: 30px; border-left: 4px solid #fff; padding-left: 15px; }
+        .card { display: flex; flex-wrap: wrap; background: var(--card); border: 1px solid var(--border); border-radius: 12px; overflow: hidden; }
+        .visual { flex: 1 1 350px; min-height: 260px; background: #1a1a1a; display: flex; flex-direction: column; align-items: center; justify-content: center; border-right: 1px solid var(--border); }
+        .visual span { font-size: 3rem; font-weight: 900; letter-spacing: 5px; }
+        .details { flex: 1 1 350px; padding: 35px; }
+        .details h3 { font-size: 2rem; margin-bottom: 10px; }
+        .details p { color: var(--muted); margin-bottom: 20px; }
+        footer { text-align: center; padding: 30px; border-top: 1px solid var(--border); color: var(--muted); font-size: 0.9rem; }
+    </style>
+</head>
+<body>
+    <header>
+        <a href="#"><img src="logo.png" alt="AUTOGAMES" class="logo-img" onerror="resimDene(this)"></a>
+        <nav><a href="#oyun">TROY</a><a href="#hakkimizda">Hakkımızda</a></nav>
+    </header>
+    <section class="hero">
+        <img src="logo.png" alt="AUTOGAMES" class="hero-logo" onerror="resimDene(this)">
+        <p>Bağımsız oyun geliştirme stüdyosu. İlk projemiz TROY ile yeni dünyaları keşfetmeye hazır olun.</p>
+        <a href="#oyun" class="btn">TROY'u İncele</a>
+    </section>
+    <section id="oyun" class="section">
+        <h2 class="title">Oyunumuz</h2>
+        <div class="card">
+            <div class="visual"><span>TROY</span><small>AUTOGAMES</small></div>
+            <div class="details">
+                <h3>TROY (Demo)</h3>
+                <p>Gelişmiş atmosfer, gerçekçi dalga fizikleri ve çoklu dil desteğiyle tasarlanan oyun deneyimi.</p>
+                
+                <!-- AŞAĞIDAKİ TIRNAKLARIN İÇİNE KENDİ DRIVE LİNKİNİ YAPIŞTIR -->
+                <a href="LINKI_BURAYA_YAPISTIR" target="_blank" class="btn">TROY Demo İndir (.ZIP)</a>
+
+            </div>
+        </div>
+    </section>
+    <section id="hakkimizda" class="section">
+        <h2 class="title">Stüdyo Hakkında</h2>
+        <p style="color:#aaa;"><strong>Autogames</strong>, oyunculara kaliteli ve özgün oyun deneyimleri sunan bağımsız bir oyun stüdyosudur.</p>
+    </section>
+    <footer>&copy; 2027 Autogames. Tüm hakları saklıdır.</footer>
+    <script>
+        function resimDene(img) {
+            const d = ["logo.PNG", "logo.jpg", "logo.JPG", "logo.jpeg", "logo.webp"];
+            let i = parseInt(img.dataset.i || "0");
+            if (i < d.length) { img.dataset.i = i + 1; img.src = d[i]; }
+        }
+    </script>
+</body>
+</html>
