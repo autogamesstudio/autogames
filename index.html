@@ -55,11 +55,9 @@
     </section>
     <footer>&copy; 2027 Autogames. Tüm hakları saklıdır.</footer>
     <script>
-        const p1 = "https://drive.";
-        const p2 = "https://google.com";
-        const p3 = "1w2DziAnWvYL5ABRxunZD9fP2Xf5dTX-5";
-        const p4 = "/view?usp=sharing";
-        document.getElementById("demoBtn").href = p1 + p2 + p3 + p4;
+        const alan = ["drive", "google", "com"].join(".");
+        const yol = "/file/d/1w2DziAnWvYL5ABRxunZD9fP2Xf5dTX-5/view?usp=sharing";
+        document.getElementById("demoBtn").href = "https://" + alan + yol;
 
         function resimDene(img) {
             const d = ["logo.PNG", "logo.jpg", "logo.JPG", "logo.jpeg", "logo.webp"];
