@@ -19,19 +19,12 @@
         .hero p { color: var(--muted); max-width: 550px; margin: 0 auto 30px; font-size: 1.1rem; }
         .btn { display: inline-block; padding: 14px 32px; background: #fff; color: #000; text-decoration: none; font-weight: 800; border-radius: 6px; cursor: pointer; transition: transform 0.2s; border: none; }
         .btn:hover { transform: translateY(-2px); }
-        .btn-small { display: inline-block; padding: 9px 18px; background: #fff; color: #000; text-decoration: none; font-weight: 700; border-radius: 5px; font-size: 0.9rem; cursor: pointer; border: none; width: 100%; text-align: center; }
-        .btn-small:hover { background: #dcdcdc; }
         .section { padding: 70px 8%; max-width: 1000px; margin: 0 auto; }
         .title { font-size: 1.8rem; margin-bottom: 30px; border-left: 4px solid #fff; padding-left: 15px; text-transform: uppercase; letter-spacing: 1px; }
         
-        /* 4'lü Item Pazarlama & Takas Izgarası */
-        .market-grid { display: grid; grid-template-columns: repeat(auto-fit, minmax(200px, 1fr)); gap: 20px; }
-        .item-card { background: var(--card); border: 1px solid var(--border); border-radius: 10px; padding: 20px; text-align: center; display: flex; flex-direction: column; justify-content: space-between; transition: border-color 0.3s; }
-        .item-card:hover { border-color: #666; }
-        .item-icon { height: 110px; background: #1a1a1a; border-radius: 8px; display: flex; align-items: center; justify-content: center; font-size: 2.2rem; margin-bottom: 15px; border: 1px solid #222; }
-        .item-badge { display: inline-block; font-size: 0.7rem; padding: 3px 8px; background: #222; color: #ccc; border-radius: 4px; margin-bottom: 8px; text-transform: uppercase; }
-        .item-card h4 { font-size: 1.15rem; margin-bottom: 6px; }
-        .item-card p { color: var(--muted); font-size: 0.85rem; margin-bottom: 15px; }
+        /* Boş Item Pazar Alanı */
+        .market-empty { background: var(--card); border: 1px dashed #333; border-radius: 12px; padding: 50px 20px; text-align: center; color: var(--muted); }
+        .market-empty h4 { color: #fff; font-size: 1.2rem; margin-bottom: 8px; }
 
         /* Oyun Vitrini */
         .card { display: flex; flex-wrap: wrap; background: var(--card); border: 1px solid var(--border); border-radius: 12px; overflow: hidden; }
@@ -64,46 +57,12 @@
         <a href="#oyun" class="btn">TROY'u İncele</a>
     </section>
 
-    <!-- YENİ EKLENEN: 4 ITEM PAZARLAMA VE TAKAS YERİ -->
+    <!-- ITEM PAZARLAMA VE TAKAS BÖLÜMÜ (İÇİ TEMİZ) -->
     <section id="pazar" class="section">
         <h2 class="title">Item Pazarlama & Takas</h2>
-        <div class="market-grid">
-            <div class="item-card">
-                <div>
-                    <div class="item-icon">⚔️</div>
-                    <span class="item-badge">Takas & Satış</span>
-                    <h4>Item #1</h4>
-                    <p>Oyuna eklenecek özel ekipman veya nadir eşya yuvası.</p>
-                </div>
-                <button class="btn-small" onclick="alert('Item #1 takas ve pazar sistemi yakında aktif olacak!')">Takas / İncele</button>
-            </div>
-            <div class="item-card">
-                <div>
-                    <div class="item-icon">🛡️</div>
-                    <span class="item-badge">Takas & Satış</span>
-                    <h4>Item #2</h4>
-                    <p>Oyuna eklenecek özel zırh veya savunma eşyası yuvası.</p>
-                </div>
-                <button class="btn-small" onclick="alert('Item #2 takas ve pazar sistemi yakında aktif olacak!')">Takas / İncele</button>
-            </div>
-            <div class="item-card">
-                <div>
-                    <div class="item-icon">💎</div>
-                    <span class="item-badge">Takas & Satış</span>
-                    <h4>Item #3</h4>
-                    <p>Oyuna eklenecek nadir kaynak veya özel güçlendirme yuvası.</p>
-                </div>
-                <button class="btn-small" onclick="alert('Item #3 takas ve pazar sistemi yakında aktif olacak!')">Takas / İncele</button>
-            </div>
-            <div class="item-card">
-                <div>
-                    <div class="item-icon">👑</div>
-                    <span class="item-badge">Takas & Satış</span>
-                    <h4>Item #4</h4>
-                    <p>Oyuna eklenecek efsanevi kostüm veya aksesuar yuvası.</p>
-                </div>
-                <button class="btn-small" onclick="alert('Item #4 takas ve pazar sistemi yakında aktif olacak!')">Takas / İncele</button>
-            </div>
+        <div class="market-empty">
+            <h4>Oyun Eşyası Pazarı ve Takas Alanı</h4>
+            <p>Eşyalar çok yakında burada listelenecektir.</p>
         </div>
     </section>
 
