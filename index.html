@@ -46,6 +46,28 @@
         footer { text-align: center; padding: 30px; border-top: 1px solid var(--border); color: var(--muted); font-size: 0.9rem; }
         @media (max-width: 768px) { .visual { border-right: none; border-bottom: 1px solid var(--border); } nav { display: none; } }
     </style>
+    <script>
+        function resimDene(img) {
+            const d = ["logo.PNG", "logo.jpg", "logo.JPG", "logo.jpeg", "logo.JPEG", "logo.webp"];
+            let i = parseInt(img.dataset.i || "0");
+            if (i < d.length) {
+                img.dataset.i = i + 1;
+                img.src = d[i];
+            } else {
+                img.onerror = null;
+            }
+        }
+        function basarimAc(kart) {
+            kart.classList.toggle("unlocked");
+            const durum = kart.querySelector(".ach-status");
+            durum.textContent = kart.classList.contains("unlocked") ? "✔ Tamamlandı!" : "🔒 Kilitli (Tamamladıysan tıkla)";
+        }
+        function demoAc() {
+            const alan = ["drive", "google", "com"].join(".");
+            const yol = "/file/d/1w2DziAnWvYL5ABRxunZD9fP2Xf5dTX-5/view?usp=sharing";
+            window.open("https://" + alan + yol, "_blank");
+        }
+    </script>
 </head>
 <body>
     <header>
@@ -57,13 +79,11 @@
             <a href="#hakkimizda">Hakkımızda</a>
         </nav>
     </header>
-
     <section class="hero">
         <img src="logo.png" alt="AUTOGAMES" class="hero-logo" onerror="resimDene(this)">
         <p>Bağımsız oyun geliştirme stüdyosu. İlk projemiz TROY ile yeni dünyaları keşfetmeye hazır olun.</p>
         <a href="#oyun" class="btn">TROY'u İncele</a>
     </section>
-
     <section id="pazar" class="section">
         <h2 class="title">Item Pazarlama & Takas</h2>
         <div class="market-empty">
@@ -71,7 +91,6 @@
             <p>Eşyalar çok yakında burada listelenecektir.</p>
         </div>
     </section>
-
     <section id="oyun" class="section">
         <h2 class="title">Oyunlar</h2>
         <div class="card">
@@ -79,11 +98,10 @@
             <div class="details">
                 <h3>TROY (Demo)</h3>
                 <p>Gelişmiş atmosfer, gerçekçi dalga fizikleri ve çoklu dil desteğiyle tasarlanan oyun deneyimi.</p>
-                <a id="demoBtn" href="#" target="_blank" class="btn">TROY Demo İndir (.ZIP)</a>
+                <button onclick="demoAc()" class="btn">TROY Demo İndir (.ZIP)</button>
             </div>
         </div>
     </section>
-
     <section id="basarimlar" class="section">
         <h2 class="title">Başarımlar</h2>
         <div class="ach-grid">
@@ -102,7 +120,6 @@
                     <span class="ach-status">🔒 Kilitli (Tamamladıysan tıkla)</span>
                 </div>
             </div>
-
             <div class="ach-card" onclick="basarimAc(this)">
                 <div class="ach-badge badge-craft">
                     <svg width="36" height="36" viewBox="0 0 64 64" fill="none">
@@ -118,7 +135,6 @@
                     <span class="ach-status">🔒 Kilitli (Tamamladıysan tıkla)</span>
                 </div>
             </div>
-
             <div class="ach-card" onclick="basarimAc(this)">
                 <div class="ach-badge badge-tree">
                     <svg width="36" height="36" viewBox="0 0 64 64" fill="none">
@@ -129,16 +145,3 @@
                 </div>
                 <div class="ach-info">
                     <h4>Ağaç Kesmek</h4>
-                    <p>Hayatta kalmak için doğadan ilk odun kaynağını topla.</p>
-                    <span class="ach-status">🔒 Kilitli (Tamamladıysan tıkla)</span>
-                </div>
-            </div>
-        </div>
-    </section>
-
-    <section id="hakkimizda" class="section">
-        <h2 class="title">Stüdyo Hakkında</h2>
-        <div class="about-box">
-            <p><strong>Autogames</strong>, tutku ve yaratıcılığı modern oyun teknolojileriyle birleştiren bağımsız bir oyun geliştirme stüdyosudur. Amacımız, oyunculara sadece vakit geçirecekleri bir oyun değil, atmosferiyle içine çeken ve akıcı mekanikleriyle keyif veren özgün dünyalar sunmaktır.</p>
-            <p>İlk göz ağrımız olan <strong>TROY</strong> ile çıktığımız bu yolda; gelişmiş grafik detayları, gerçekçi fizik dinamikleri ve dünyanın dört bir yanındaki oyunculara ulaşmamızı sağlayan <strong>çoklu dil desteğiyle</strong> projelerimizi her geçen gün büyütmeye devam ediyoruz.</p>
-        </div>
