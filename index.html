@@ -12,7 +12,7 @@
         body { background: var(--bg); color: var(--text); line-height: 1.6; }
         header { display: flex; justify-content: space-between; align-items: center; padding: 15px 8%; border-bottom: 1px solid var(--border); position: sticky; top: 0; background: #000; z-index: 100; }
         .logo-img { height: 48px; width: auto; }
-        nav a { color: var(--muted); text-decoration: none; margin-left: 22px; font-weight: 500; transition: color 0.3s; }
+        nav a { color: var(--muted); text-decoration: none; margin-left: 20px; font-weight: 500; transition: color 0.3s; font-size: 0.95rem; }
         nav a:hover { color: #fff; }
         .hero { text-align: center; padding: 60px 8% 80px; border-bottom: 1px solid var(--border); }
         .hero-logo { max-width: 450px; width: 100%; margin: 0 auto 20px; display: block; }
@@ -33,6 +33,20 @@
         .details { flex: 1 1 350px; padding: 35px; }
         .details h3 { font-size: 2rem; margin-bottom: 10px; }
         .details p { color: var(--muted); margin-bottom: 20px; }
+
+        /* Başarımlar Bölümü (Özel Rozet Tasarımlı) */
+        .ach-grid { display: grid; grid-template-columns: repeat(auto-fit, minmax(280px, 1fr)); gap: 20px; }
+        .ach-card { display: flex; align-items: center; gap: 18px; background: linear-gradient(145deg, #141414, #0a0a0a); border: 1px solid #2a2a2a; padding: 20px; border-radius: 12px; cursor: pointer; transition: transform 0.25s, border-color 0.3s, box-shadow 0.3s; }
+        .ach-card:hover { transform: translateY(-3px); border-color: #666; }
+        .ach-card.unlocked { border-color: #ffffff; background: linear-gradient(145deg, #1e1e1e, #111111); box-shadow: 0 0 20px rgba(255, 255, 255, 0.12); }
+        .ach-badge { width: 64px; height: 64px; border-radius: 12px; display: flex; align-items: center; justify-content: center; flex-shrink: 0; border: 1px solid #333; box-shadow: inset 0 0 12px rgba(0,0,0,0.8); }
+        .badge-bear { background: radial-gradient(circle at top left, #4a1515, #140505); border-color: #7f1d1d; }
+        .badge-craft { background: radial-gradient(circle at top left, #422c10, #140d03); border-color: #92400e; }
+        .badge-tree { background: radial-gradient(circle at top left, #123822, #04120a); border-color: #166534; }
+        .ach-info h4 { font-size: 1.15rem; margin-bottom: 4px; color: #fff; }
+        .ach-info p { color: var(--muted); font-size: 0.88rem; }
+        .ach-status { font-size: 0.72rem; color: #777; margin-top: 6px; display: block; text-transform: uppercase; letter-spacing: 0.5px; }
+        .ach-card.unlocked .ach-status { color: #ffffff; font-weight: 800; }
         
         /* Stüdyo Hakkında */
         .about-box { background: var(--card); border: 1px solid var(--border); padding: 35px; border-radius: 12px; color: #cccccc; font-size: 1.05rem; }
@@ -46,8 +60,8 @@
         <a href="#"><img src="logo.png" alt="AUTOGAMES" class="logo-img" onerror="resimDene(this)"></a>
         <nav>
             <a href="#pazar">Item Pazar & Takas</a>
-            <a href="#oyun">TROY</a>
             <a href="#oyun">Oyunlar</a>
+            <a href="#basarimlar">Başarımlar</a>
             <a href="#hakkimizda">Hakkımızda</a>
         </nav>
     </header>
@@ -57,7 +71,6 @@
         <a href="#oyun" class="btn">TROY'u İncele</a>
     </section>
 
-    <!-- ITEM PAZARLAMA VE TAKAS BÖLÜMÜ (İÇİ TEMİZ) -->
     <section id="pazar" class="section">
         <h2 class="title">Item Pazarlama & Takas</h2>
         <div class="market-empty">
@@ -77,24 +90,65 @@
             </div>
         </div>
     </section>
+
+    <!-- ÖZEL ROZETLİ BAŞARIMLAR -->
+    <section id="basarimlar" class="section">
+        <h2 class="title">Başarımlar</h2>
+        <div class="ach-grid">
+            
+            <!-- 1. Ayıya Ölmek -->
+            <div class="ach-card" onclick="basarimAc(this)">
+                <div class="ach-badge badge-bear">
+                    <svg width="36" height="36" viewBox="0 0 64 64" fill="none" xmlns="http://w3.org">
+                        <path d="M14 10 C18 24, 16 40, 12 54" stroke="#ef4444" stroke-width="5" stroke-linecap="round"/>
+                        <path d="M26 8 C30 24, 28 42, 24 56" stroke="#f87171" stroke-width="5.5" stroke-linecap="round"/>
+                        <path d="M38 10 C42 25, 40 41, 36 54" stroke="#ef4444" stroke-width="5" stroke-linecap="round"/>
+                        <path d="M50 14 C53 26, 51 39, 48 50" stroke="#dc2626" stroke-width="4.5" stroke-linecap="round"/>
+                    </svg>
+                </div>
+                <div class="ach-info">
+                    <h4>Ayıya Ölmek</h4>
+                    <p>Vahşi doğanın acımasız yüzüyle tanış ve bir ayıya yenik düş.</p>
+                    <span class="ach-status">🔒 Kilitli (Tamamladıysan tıkla)</span>
+                </div>
+            </div>
+
+            <!-- 2. İlk Craft Yapımı -->
+            <div class="ach-card" onclick="basarimAc(this)">
+                <div class="ach-badge badge-craft">
+                    <svg width="36" height="36" viewBox="0 0 64 64" fill="none" xmlns="http://w3.org">
+                        <path d="M12 40 H52 L46 52 H18 L12 40 Z" fill="#f59e0b" stroke="#fef3c7" stroke-width="2.5"/>
+                        <rect x="24" y="32" width="16" height="8" fill="#d97706"/>
+                        <path d="M36 10 L46 20 L38 28 L28 18 Z" fill="#e5e7eb" stroke="#ffffff" stroke-width="2"/>
+                        <path d="M33 23 L18 38" stroke="#fbbf24" stroke-width="5" stroke-linecap="round"/>
+                    </svg>
+                </div>
+                <div class="ach-info">
+                    <h4>İlk Craft Yapımı</h4>
+                    <p>Topladığın malzemeleri birleştirerek ilk eşyanı üret.</p>
+                    <span class="ach-status">🔒 Kilitli (Tamamladıysan tıkla)</span>
+                </div>
+            </div>
+
+            <!-- 3. Ağaç Kesmek -->
+            <div class="ach-card" onclick="basarimAc(this)">
+                <div class="ach-badge badge-tree">
+                    <svg width="36" height="36" viewBox="0 0 64 64" fill="none" xmlns="http://w3.org">
+                        <path d="M18 52 L48 16" stroke="#d97706" stroke-width="6" stroke-linecap="round"/>
+                        <path d="M36 14 C44 10, 54 14, 56 22 C48 24, 42 26, 38 30 L32 22 Z" fill="#e5e7eb" stroke="#ffffff" stroke-width="2.5"/>
+                        <path d="M14 38 C20 32, 30 32, 36 38 L25 48 Z" fill="#22c55e" stroke="#86efac" stroke-width="2"/>
+                    </svg>
+                </div>
+                <div class="ach-info">
+                    <h4>Ağaç Kesmek</h4>
+                    <p>Hayatta kalmak için doğadan ilk odun kaynağını topla.</p>
+                    <span class="ach-status">🔒 Kilitli (Tamamladıysan tıkla)</span>
+                </div>
+            </div>
+
+        </div>
+    </section>
+
     <section id="hakkimizda" class="section">
         <h2 class="title">Stüdyo Hakkında</h2>
         <div class="about-box">
-            <p><strong>Autogames</strong>, tutku ve yaratıcılığı modern oyun teknolojileriyle birleştiren bağımsız bir oyun geliştirme stüdyosudur. Amacımız, oyunculara sadece vakit geçirecekleri bir oyun değil, atmosferiyle içine çeken ve akıcı mekanikleriyle keyif veren özgün dünyalar sunmaktır.</p>
-            <p>İlk göz ağrımız olan <strong>TROY</strong> ile çıktığımız bu yolda; gelişmiş grafik detayları, gerçekçi fizik dinamikleri ve dünyanın dört bir yanındaki oyunculara ulaşmamızı sağlayan <strong>çoklu dil desteğiyle</strong> projelerimizi her geçen gün büyütmeye devam ediyoruz.</p>
-        </div>
-    </section>
-    <footer>&copy; 2027 Autogames. Tüm hakları saklıdır.</footer>
-    <script>
-        const alan = ["drive", "google", "com"].join(".");
-        const yol = "/file/d/1w2DziAnWvYL5ABRxunZD9fP2Xf5dTX-5/view?usp=sharing";
-        document.getElementById("demoBtn").href = "https://" + alan + yol;
-
-        function resimDene(img) {
-            const d = ["logo.PNG", "logo.jpg", "logo.JPG", "logo.jpeg", "logo.webp"];
-            let i = parseInt(img.dataset.i || "0");
-            if (i < d.length) { img.dataset.i = i + 1; img.src = d[i]; }
-        }
-    </script>
-</body>
-</html>
