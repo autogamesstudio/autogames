@@ -16,7 +16,7 @@
         .hero { text-align: center; padding: 60px 8% 80px; border-bottom: 1px solid var(--border); }
         .hero-logo { max-width: 450px; width: 100%; margin: 0 auto 20px; display: block; }
         .hero p { color: var(--muted); max-width: 550px; margin: 0 auto 30px; font-size: 1.1rem; }
-        .btn { display: inline-block; padding: 14px 32px; background: #fff; color: #000; text-decoration: none; font-weight: 800; border-radius: 6px; }
+        .btn { display: inline-block; padding: 14px 32px; background: #fff; color: #000; text-decoration: none; font-weight: 800; border-radius: 6px; cursor: pointer; }
         .section { padding: 70px 8%; max-width: 1000px; margin: 0 auto; }
         .title { font-size: 1.8rem; margin-bottom: 30px; border-left: 4px solid #fff; padding-left: 15px; }
         .card { display: flex; flex-wrap: wrap; background: var(--card); border: 1px solid var(--border); border-radius: 12px; overflow: hidden; }
@@ -45,10 +45,7 @@
             <div class="details">
                 <h3>TROY (Demo)</h3>
                 <p>Gelişmiş atmosfer, gerçekçi dalga fizikleri ve çoklu dil desteğiyle tasarlanan oyun deneyimi.</p>
-                
-                <!-- AŞAĞIDAKİ TIRNAKLARIN İÇİNE KENDİ DRIVE LİNKİNİ YAPIŞTIR -->
-                <a href="LINKI_BURAYA_YAPISTIR" target="_blank" class="btn">TROY Demo İndir (.ZIP)</a>
-
+                <a id="demoBtn" href="#" target="_blank" class="btn">TROY Demo İndir (.ZIP)</a>
             </div>
         </div>
     </section>
@@ -58,6 +55,12 @@
     </section>
     <footer>&copy; 2027 Autogames. Tüm hakları saklıdır.</footer>
     <script>
+        const p1 = "https://drive.";
+        const p2 = "https://google.com";
+        const p3 = "1w2DziAnWvYL5ABRxunZD9fP2Xf5dTX-5";
+        const p4 = "/view?usp=sharing";
+        document.getElementById("demoBtn").href = p1 + p2 + p3 + p4;
+
         function resimDene(img) {
             const d = ["logo.PNG", "logo.jpg", "logo.JPG", "logo.jpeg", "logo.webp"];
             let i = parseInt(img.dataset.i || "0");
