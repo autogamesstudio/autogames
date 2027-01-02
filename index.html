@@ -8,49 +8,48 @@
 :root{--bg:#000;--card:#111;--text:#fff;--muted:#aaa;--border:#262626}
 *{margin:0;padding:0;box-sizing:border-box;font-family:'Segoe UI',sans-serif}
 html{scroll-behavior:smooth}body{background:var(--bg);color:var(--text);line-height:1.6}
-header{display:flex;justify-content:space-between;align-items:center;padding:15px 6%;border-bottom:1px solid var(--border);position:sticky;top:0;background:#000;z-index:100}
-.logo-img{height:46px}nav a{color:var(--muted);text-decoration:none;margin-left:12px;font-size:.86rem}nav a:hover{color:#fff}
-.hero{text-align:center;padding:50px 8% 70px;border-bottom:1px solid var(--border)}
-.hero-logo{max-width:430px;width:100%;margin:0 auto 18px;display:block}.hero p{color:var(--muted);max-width:540px;margin:0 auto 26px;font-size:1.05rem}
-.btn{display:inline-block;padding:12px 26px;background:#fff;color:#000;text-decoration:none;font-weight:800;border-radius:6px;cursor:pointer;border:none;font-size:.92rem}
-.btn-dark{background:#222;color:#fff;border:1px solid #444}
-.section{padding:52px 8%;max-width:1000px;margin:0 auto}
-.title{font-size:1.65rem;margin-bottom:22px;border-left:4px solid #fff;padding-left:14px;text-transform:uppercase}
-.box{background:var(--card);border:1px solid var(--border);padding:26px;border-radius:12px}
+header{display:flex;justify-content:space-between;align-items:center;padding:14px 6%;border-bottom:1px solid var(--border);position:sticky;top:0;background:#000;z-index:100}
+.logo-img{height:46px}nav a{color:var(--muted);text-decoration:none;margin-left:12px;font-size:.85rem}nav a:hover{color:#fff}
+.hero{text-align:center;padding:50px 8% 65px;border-bottom:1px solid var(--border)}
+.hero-logo{max-width:420px;width:100%;margin:0 auto 16px;display:block}.hero p{color:var(--muted);max-width:540px;margin:0 auto 24px}
+.btn{display:inline-block;padding:12px 26px;background:#fff;color:#000;text-decoration:none;font-weight:800;border-radius:6px;cursor:pointer;border:none;font-size:.9rem}
+.btn-dark{background:#222;color:#fff;border:1px solid #444;padding:6px 12px;font-size:.8rem}
+.section{padding:48px 8%;max-width:1000px;margin:0 auto}
+.title{font-size:1.6rem;margin-bottom:20px;border-left:4px solid #fff;padding-left:14px;text-transform:uppercase}
+.box{background:var(--card);border:1px solid var(--border);padding:24px;border-radius:12px}
 .empty{border-style:dashed;text-align:center;color:var(--muted)}.empty h4{color:#fff;margin-bottom:6px}
 .card{display:flex;flex-wrap:wrap;background:var(--card);border:1px solid var(--border);border-radius:12px;overflow:hidden}
-.visual{flex:1 1 330px;min-height:230px;background:#1a1a1a;display:flex;flex-direction:column;align-items:center;justify-content:center;border-right:1px solid var(--border)}.visual span{font-size:3rem;font-weight:900;letter-spacing:5px}
-.details{flex:1 1 330px;padding:30px}.details h3{font-size:1.85rem;margin-bottom:10px}.details p{color:var(--muted);margin-bottom:18px}
-.cgrid{display:grid;grid-template-columns:repeat(auto-fit,minmax(195px,1fr));gap:10px;margin-bottom:16px}
-.citem{background:var(--card);border:1px solid var(--border);padding:11px 13px;border-radius:8px;display:flex;align-items:center;gap:10px;font-size:.86rem;color:#ccc}
-.kcap{background:#222;border:1px solid #555;color:#fff;font-weight:800;font-size:.75rem;padding:4px 7px;border-radius:5px;white-space:nowrap}
-.agrid{display:grid;grid-template-columns:repeat(auto-fit,minmax(270px,1fr));gap:15px}
-.acard{display:flex;align-items:center;gap:14px;background:#121212;border:1px solid #2a2a2a;padding:15px;border-radius:12px;cursor:pointer}
+.visual{flex:1 1 320px;min-height:220px;background:#1a1a1a;display:flex;flex-direction:column;align-items:center;justify-content:center;border-right:1px solid var(--border)}.visual span{font-size:3rem;font-weight:900;letter-spacing:5px}
+.details{flex:1 1 320px;padding:28px}.details h3{font-size:1.8rem;margin-bottom:10px}.details p{color:var(--muted);margin-bottom:18px}
+.inp{width:100%;padding:10px 13px;background:#080808;border:1px solid #333;border-radius:6px;color:#fff;font-size:.9rem}
+.row{display:flex;flex-wrap:wrap;gap:10px;margin-bottom:10px}.row .inp{flex:1 1 190px}
+.chat{background:#080808;border:1px solid #262626;border-radius:8px;height:140px;overflow-y:auto;padding:10px;margin:10px 0;font-size:.86rem}
+.mtag{display:inline-block;background:#1f1f1f;border:1px solid #333;padding:2px 9px;border-radius:20px;font-size:.76rem;margin:4px 5px 0 0;color:#ccc}
+.cgrid{display:grid;grid-template-columns:repeat(auto-fit,minmax(190px,1fr));gap:10px;margin-bottom:14px}
+.citem{background:var(--card);border:1px solid var(--border);padding:10px 12px;border-radius:8px;display:flex;align-items:center;gap:10px;font-size:.85rem;color:#ccc}
+.kcap{background:#222;border:1px solid #555;color:#fff;font-weight:800;font-size:.74rem;padding:3px 7px;border-radius:5px;white-space:nowrap}
+.agrid{display:grid;grid-template-columns:repeat(auto-fit,minmax(265px,1fr));gap:14px}
+.acard{display:flex;align-items:center;gap:13px;background:#121212;border:1px solid #2a2a2a;padding:14px;border-radius:12px;cursor:pointer}
 .acard.unlocked{border-color:#fff;background:#1c1c1c}
-.abadge{width:54px;height:54px;border-radius:10px;display:flex;align-items:center;justify-content:center;flex-shrink:0;border:1px solid #333}
+.abadge{width:50px;height:50px;border-radius:10px;display:flex;align-items:center;justify-content:center;flex-shrink:0;border:1px solid #333}
 .bb{background:#3b1111;border-color:#7f1d1d}.bc{background:#38240c;border-color:#92400e}.bt{background:#0f2e1c;border-color:#166534}
-.ainfo h4{font-size:1.02rem;color:#fff}.ainfo p{color:var(--muted);font-size:.83rem}.astat{font-size:.7rem;color:#777;margin-top:4px;display:block;text-transform:uppercase}.acard.unlocked .astat{color:#fff;font-weight:800}
-.upd-item{border-bottom:1px solid #222;padding-bottom:14px;margin-bottom:14px}.upd-item:last-child{border:none;padding-bottom:0;margin-bottom:0}
-.upd-tag{display:inline-block;background:#222;color:#fff;font-size:.73rem;font-weight:800;padding:3px 8px;border-radius:4px;margin-right:8px}
-.inp{width:100%;padding:11px 14px;background:#080808;border:1px solid #333;border-radius:6px;color:#fff;font-size:.92rem;margin-bottom:10px}
-.clan-row{display:flex;flex-wrap:wrap;gap:10px;margin-bottom:12px}.clan-row .inp{flex:1 1 200px;margin-bottom:0}
-.chat-box{background:#080808;border:1px solid #262626;border-radius:8px;height:160px;overflow-y:auto;padding:12px;margin:12px 0;font-size:.88rem}
-.chat-msg{margin-bottom:6px;color:#ddd}.chat-msg strong{color:#fff}
-.member-tag{display:inline-block;background:#1f1f1f;border:1px solid #333;padding:3px 10px;border-radius:20px;font-size:.78rem;margin:4px 6px 4px 0;color:#ccc}
-.nbox{display:flex;flex-wrap:wrap;align-items:center;justify-content:space-between;gap:18px}
-footer{text-align:center;padding:26px;border-top:1px solid var(--border);color:var(--muted);font-size:.86rem}
+.ainfo h4{font-size:1rem;color:#fff}.ainfo p{color:var(--muted);font-size:.82rem}.astat{font-size:.68rem;color:#777;margin-top:4px;display:block;text-transform:uppercase}.acard.unlocked .astat{color:#fff;font-weight:800}
+.uitem{border-bottom:1px solid #222;padding-bottom:12px;margin-bottom:12px}.uitem:last-child{border:none;padding:0;margin:0}
+.utag{background:#222;color:#fff;font-size:.72rem;font-weight:800;padding:2px 8px;border-radius:4px;margin-right:8px}
+.nbox{display:flex;flex-wrap:wrap;align-items:center;justify-content:space-between;gap:16px}
+footer{text-align:center;padding:24px;border-top:1px solid var(--border);color:var(--muted);font-size:.85rem}
 @media(max-width:768px){.visual{border-right:none;border-bottom:1px solid var(--border)}nav{display:none}}
 </style>
 <script>
 function resimDene(i){const d=["logo.PNG","logo.jpg","logo.JPG","logo.jpeg","logo.webp"];let n=parseInt(i.dataset.i||"0");if(n<d.length){i.dataset.i=n+1;i.src=d[n]}else{i.onerror=null}}
 function basarimAc(k){k.classList.toggle("unlocked");k.querySelector(".astat").textContent=k.classList.contains("unlocked")?"✔ Tamamlandı!":"🔒 Kilitli (Tamamladıysan tıkla)"}
 function demoAc(){window.open("https://"+["drive","google","com"].join(".")+"/file/d/1w2DziAnWvYL5ABRxunZD9fP2Xf5dTX-5/view?usp=sharing","_blank")}
-function bildirimAc(b){if("Notification"in window)Notification.requestPermission().then(p=>{if(p==="granted")new Notification("Autogames",{body:"Bildirimler etkinleştirildi!"})});b.textContent="✔ Bildirimler Etkinleştirildi";b.style.background="#22c55e";b.style.color="#fff";document.getElementById("bd").textContent="Durum: Aktif — Duyurular açık."}
-let klanVeri=JSON.parse(localStorage.getItem("ag_klan")||"null");
-function klanCiz(){const g=document.getElementById("klanGiris"),p=document.getElementById("klanPanel");if(!klanVeri){g.style.display="block";p.style.display="none";return}g.style.display="none";p.style.display="block";document.getElementById("kAdBaslik").textContent="🛡️ Klan: "+klanVeri.ad+" ("+klanVeri.uyeler.length+"/10 Üye)";document.getElementById("kUyeler").innerHTML=klanVeri.uyeler.map(u=>"<span class='member-tag'>ID: "+u+"</span>").join("");const c=document.getElementById("kChat");c.innerHTML=klanVeri.mesajlar.map(m=>"<div class='chat-msg'><strong>["+m.id+"]:</strong> "+m.txt+"</div>").join("");c.scrollTop=c.scrollHeight}
-function klanKurKatil(){const id=document.getElementById("oyuncuId").value.trim(),ad=document.getElementById("klanAdi").value.trim();if(!id||!ad){alert("Lütfen Oyuncu ID ve Klan Adı girin!");return}if(!klanVeri||klanVeri.ad!==ad){klanVeri={ad:ad,aktifId:id,uyeler:[id],mesajlar:[{id:"SİSTEM",txt:id+" tarafından "+ad+" klanı kuruldu."}]}}else{klanVeri.aktifId=id;if(!klanVeri.uyeler.includes(id))klanVeri.uyeler.push(id);klanVeri.mesajlar.push({id:"SİSTEM",txt:id+" klana katıldı."})}localStorage.setItem("ag_klan",JSON.stringify(klanVeri));klanCiz()}
-function klanMesajAt(){const inp=document.getElementById("kMesaj"),t=inp.value.trim();if(!t||!klanVeri)return;klanVeri.mesajlar.push({id:klanVeri.aktifId,txt:t.replace(/</g,"&lt;")});inp.value="";localStorage.setItem("ag_klan",JSON.stringify(klanVeri));klanCiz()}
-function klanCik(){localStorage.removeItem("ag_klan");klanVeri=null;klanCiz()}
+function bildirimAc(b){if("Notification"in window)Notification.requestPermission().then(p=>{if(p==="granted")new Notification("Autogames",{body:"Bildirimler etkinleştirildi!"})});b.textContent="✔ Bildirimler Etkinleştirildi";b.style.background="#22c55e";b.style.color="#fff";document.getElementById("bd").textContent="Durum: Aktif"}
+let kv=JSON.parse(localStorage.getItem("ag_klan")||"null");
+function klanCiz(){const g=document.getElementById("kg"),p=document.getElementById("kp");if(!kv){g.style.display="block";p.style.display="none";return}g.style.display="none";p.style.display="block";document.getElementById("ka").textContent="🛡️ Klan: "+kv.ad+" ("+kv.u.length+"/10)";document.getElementById("ku").innerHTML=kv.u.map(u=>"<span class='mtag'>ID: "+u+"</span>").join("");const c=document.getElementById("kc");c.innerHTML=kv.m.map(m=>"<div style='margin-bottom:5px'><strong>["+m.id+"]:</strong> "+m.t+"</div>").join("");c.scrollTop=c.scrollHeight}
+function klanGir(){const id=document.getElementById("oid").value.trim(),ad=document.getElementById("kad").value.trim();if(!id||!ad){alert("Oyuncu ID ve Klan Adı girin!");return}if(!kv||kv.ad!==ad)kv={ad:ad,aid:id,u:[id],m:[{id:"SİSTEM",t:id+" klanı kurdu."}]};else{kv.aid=id;if(!kv.u.includes(id))kv.u.push(id);kv.m.push({id:"SİSTEM",t:id+" katıldı."})}localStorage.setItem("ag_klan",JSON.stringify(kv));klanCiz()}
+function klanAt(){const i=document.getElementById("km"),t=i.value.trim();if(!t||!kv)return;kv.m.push({id:kv.aid,t:t.replace(/</g,"&lt;")});i.value="";localStorage.setItem("ag_klan",JSON.stringify(kv));klanCiz()}
+function klanCik(){localStorage.removeItem("ag_klan");kv=null;klanCiz()}
 window.addEventListener("DOMContentLoaded",klanCiz);
 </script>
 </head>
@@ -59,4 +58,4 @@ window.addEventListener("DOMContentLoaded",klanCiz);
 <div class="hero"><img src="logo.png" alt="AUTOGAMES" class="hero-logo" onerror="resimDene(this)"><p>Bağımsız oyun geliştirme stüdyosu. İlk projemiz TROY ile yeni dünyaları keşfetmeye hazır olun.</p><a href="#oyun" class="btn">TROY'u İncele</a></div>
 <div id="pazar" class="section"><h2 class="title">Item Pazarlama & Takas</h2><div class="box empty"><h4>Oyun Eşyası Pazarı ve Takas Alanı</h4><p>Eşyalar çok yakında burada listelenecektir.</p></div></div>
 <div id="oyun" class="section"><h2 class="title">Oyunlar</h2><div class="card"><div class="visual"><span>TROY</span><small>AUTOGAMES</small></div><div class="details"><h3>TROY (Demo)</h3><p>Gelişmiş atmosfer, gerçekçi dalga fizikleri ve çoklu dil desteğiyle tasarlanan oyun deneyimi.</p><button onclick="demoAc()" class="btn">TROY Demo İndir (.ZIP)</button></div></div></div>
-<div id="klan" class="section"><h2 class="title">Klan Kur & Klan Sohbeti</h2><div class="box"><div id="klanGiris"><p style="color:#aaa;font-size:.92rem;margin-bottom:14px">Arkadaşlarınla oyuna katılmak ve klan içinden yazışmak için sadece <strong>Oyuncu ID</strong> ve <strong>Klan Adı</strong> gir.</p><div class="clan-row"><input id="oyuncuId" class="inp" placeholder="Oyuncu ID (Örn: TR-1042)"><input id="klanAdi" class="inp" placeholder="Klan Adı (Örn: TROY-TEAM)"></div><button onclick="klanKurKatil()" class="btn">Klan Kur / Katıl</button></div><div id="klanPanel" style="display:none"><div style="display:flex;justify-content:space-between;align-items:center;flex-wrap:wrap;gap:10px"><h4 id="kAdBaslik" style="color:#fff"></h4><button onclick="klanCik()" class="btn btn-dark" style="padding:7px 14px;font-size:.8rem">Klandan Ayrıl</button></div><div id="kUyeler" style="margin-top:8px"></div><div id="kChat" class="chat-box"></div><div class="clan-row"><input id="kMesaj" class="inp" placeholder="Klan sohbetine mesaj yaz..." onkeydown="if(event.key==='Enter')klanMesajAt()"><button onclick="klanMesajAt()" class="btn">Gönder</button></div></div></div></div>
+<div id="klan" class="section"><h2 class="title">Klan Kur & Klan Sohbeti</h2><div class="box"><div id="kg"><p style="color:#aaa;font-size:.9rem;margin-bottom:12px">Arkadaşlarınla oyuna katılmak ve klan içinden yazışmak için sadece <strong>Oyuncu ID</strong> ve <strong>Klan Adı</strong> gir.</p><div class="row"><input id="oid" class="inp" placeholder="Oyuncu ID (Örn: TR-1042)"><input id="kad" class="inp" placeholder="Klan Adı (Örn: TROY-TEAM)"></div><button onclick="klanGir()" class="btn">Klan Kur / Katıl</button></div><div id="kp" style="display:none"><div style="display:flex;justify-content:space-between;align-items:center"><h4 id="ka"></h4><button onclick="klanCik()" class="btn btn-dark">Ayrıl</button></div><div id="ku"></div><div id="kc" class="chat"></div><div class="row"><input id="km" class="inp" placeholder="Mesaj yaz..." onkeydown="if(event.key==='Enter')klanAt()"><button onclick="klanAt()" class="btn">Gönder</button></div></div></div></div>
