@@ -12,12 +12,13 @@
         body { background: var(--bg); color: var(--text); line-height: 1.6; }
         header { display: flex; justify-content: space-between; align-items: center; padding: 15px 8%; border-bottom: 1px solid var(--border); position: sticky; top: 0; background: #000; z-index: 100; }
         .logo-img { height: 48px; width: auto; }
-        nav a { color: var(--muted); text-decoration: none; margin-left: 20px; font-weight: 500; font-size: 0.95rem; }
+        nav a { color: var(--muted); text-decoration: none; margin-left: 18px; font-weight: 500; font-size: 0.92rem; }
         nav a:hover { color: #fff; }
         .hero { text-align: center; padding: 60px 8% 80px; border-bottom: 1px solid var(--border); }
         .hero-logo { max-width: 450px; width: 100%; margin: 0 auto 20px; display: block; }
         .hero p { color: var(--muted); max-width: 550px; margin: 0 auto 30px; font-size: 1.1rem; }
-        .btn { display: inline-block; padding: 14px 32px; background: #fff; color: #000; text-decoration: none; font-weight: 800; border-radius: 6px; cursor: pointer; border: none; }
+        .btn { display: inline-block; padding: 14px 32px; background: #fff; color: #000; text-decoration: none; font-weight: 800; border-radius: 6px; cursor: pointer; border: none; transition: 0.2s; }
+        .btn:hover { opacity: 0.9; }
         .section { padding: 70px 8%; max-width: 1000px; margin: 0 auto; }
         .title { font-size: 1.8rem; margin-bottom: 30px; border-left: 4px solid #fff; padding-left: 15px; text-transform: uppercase; letter-spacing: 1px; }
         .market-empty { background: var(--card); border: 1px dashed #333; border-radius: 12px; padding: 50px 20px; text-align: center; color: var(--muted); }
@@ -40,6 +41,10 @@
         .ach-info p { color: var(--muted); font-size: 0.88rem; }
         .ach-status { font-size: 0.72rem; color: #777; margin-top: 6px; display: block; text-transform: uppercase; }
         .ach-card.unlocked .ach-status { color: #fff; font-weight: 800; }
+        .notif-box { background: var(--card); border: 1px solid var(--border); padding: 35px; border-radius: 12px; display: flex; flex-wrap: wrap; align-items: center; justify-content: space-between; gap: 20px; }
+        .notif-text h4 { font-size: 1.25rem; margin-bottom: 6px; color: #fff; }
+        .notif-text p { color: var(--muted); font-size: 0.95rem; }
+        .notif-status { font-size: 0.8rem; color: #888; margin-top: 8px; display: block; }
         .about-box { background: var(--card); border: 1px solid var(--border); padding: 35px; border-radius: 12px; color: #ccc; font-size: 1.05rem; }
         .about-box p + p { margin-top: 15px; }
         footer { text-align: center; padding: 30px; border-top: 1px solid var(--border); color: var(--muted); font-size: 0.9rem; }
@@ -58,6 +63,17 @@
         function demoAc() {
             window.open("https://" + ["drive", "google", "com"].join(".") + "/file/d/1w2DziAnWvYL5ABRxunZD9fP2Xf5dTX-5/view?usp=sharing", "_blank");
         }
+        function bildirimAc(btn) {
+            if ("Notification" in window) {
+                Notification.requestPermission().then(function(p) {
+                    if (p === "granted") { new Notification("Autogames", { body: "Bildirimler etkinleştirildi! TROY güncellemelerini kaçırmayacaksın." }); }
+                });
+            }
+            btn.textContent = "✔ Bildirimler Etkinleştirildi";
+            btn.style.background = "#22c55e";
+            btn.style.color = "#fff";
+            document.getElementById("bildirimDurum").textContent = "Durum: Aktif — Yeni oyun ve güncelleme duyuruları açık.";
+        }
     </script>
 </head>
 <body>
@@ -67,6 +83,7 @@
             <a href="#pazar">Item Pazar & Takas</a>
             <a href="#oyun">Oyunlar</a>
             <a href="#basarimlar">Başarımlar</a>
+            <a href="#bildirimler">Bildirimler</a>
             <a href="#hakkimizda">Hakkımızda</a>
         </nav>
     </header>
@@ -106,17 +123,3 @@
             </div>
             <div class="ach-card" onclick="basarimAc(this)">
                 <div class="ach-badge badge-tree"><svg width="36" height="36" viewBox="0 0 64 64" fill="none"><path d="M18 52 L48 16" stroke="#d97706" stroke-width="6" stroke-linecap="round"/><path d="M36 14 C44 10, 54 14, 56 22 C48 24, 42 26, 38 30 L32 22 Z" fill="#e5e7eb" stroke="#fff" stroke-width="2.5"/><path d="M14 38 C20 32, 30 32, 36 38 L25 48 Z" fill="#22c55e" stroke="#86efac" stroke-width="2"/></svg></div>
-                <div class="ach-info"><h4>Ağaç Kesmek</h4><p>Hayatta kalmak için doğadan ilk odun kaynağını topla.</p><span class="ach-status">🔒 Kilitli (Tamamladıysan tıkla)</span></div>
-            </div>
-        </div>
-    </div>
-    <div id="hakkimizda" class="section">
-        <h2 class="title">Stüdyo Hakkında</h2>
-        <div class="about-box">
-            <p><strong>Autogames</strong>, tutku ve yaratıcılığı modern oyun teknolojileriyle birleştiren bağımsız bir oyun geliştirme stüdyosudur. Amacımız, oyunculara sadece vakit geçirecekleri bir oyun değil, atmosferiyle içine çeken ve akıcı mekanikleriyle keyif veren özgün dünyalar sunmaktır.</p>
-            <p>İlk göz ağrımız olan <strong>TROY</strong> ile çıktığımız bu yolda; gelişmiş grafik detayları, gerçekçi fizik dinamikleri ve dünyanın dört bir yanındaki oyunculara ulaşmamızı sağlayan <strong>çoklu dil desteğiyle</strong> projelerimizi her geçen gün büyütmeye devam ediyoruz.</p>
-        </div>
-    </div>
-    <footer>&copy; 2027 Autogames. Tüm hakları saklıdır.</footer>
-</body>
-</html>
